@@ -1,0 +1,34 @@
+{
+  "units": "m, rad",
+  "role": "Suggested box layouts; not measured physical trial outcomes.",
+  "arena": "2.5 x 4.5 m from supplied platform material",
+  "box_size_m": [
+    0.17,
+    0.17
+  ],
+  "pocket_inner_width_m": 0.29,
+  "engineering_defaults": {
+    "safety_margin_m": 0.01,
+    "terminal_reverse_distance_m": 0.2,
+    "sample_spacing_max_m": 0.01,
+    "collision_step_max_m": 0.005
+  },
+  "examples": [
+    {
+      "file": "01_straight_reverse.json",
+      "description": "Aligned reverse approach; reference check."
+    },
+    {
+      "file": "02_forward_reverse.json",
+      "description": "Entrance from the lower left; reverse into the narrow pocket."
+    },
+    {
+      "file": "03_reverse_detour.json",
+      "description": "A box obstructs the direct reverse connection."
+    },
+    {
+      "file": "04_opposed_heading.json",
+      "description": "Start and goal body headings differ by 180 degrees."
+    }
+  ]
+}

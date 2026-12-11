@@ -1,0 +1,36 @@
+{
+  "command": [
+    "D:\\Chanwo\\RobotPlanners\\tooling\\cmake\\data\\bin\\ctest.exe",
+    "--test-dir",
+    "D:\\Chanwo\\RobotPlanners\\build",
+    "--output-on-failure"
+  ],
+  "exit_code": 0,
+  "output": "Test project D:/Chanwo/RobotPlanners/build\n    Start 1: pocket_planner_geometry_and_api\n1/1 Test #1: pocket_planner_geometry_and_api ...   Passed    0.06 sec\n\n100% tests passed out of 1\n\nTotal Test time (real) =   0.07 sec\n",
+  "compiler": "Clang 23.1.4, x86_64-w64-windows-gnu",
+  "build_type": "Release",
+  "ros_runtime_tested": false,
+  "linux_gcc_tested": false,
+  "source_sha256": {
+    "CMakeLists.txt": "4b65dfa41842954e1b1c18c9899916e97b71d4aba51909d2dd8772b3fc93f757",
+    "README.md": "47930c989cf571ede44be7202d84b72f815fc336f8870c26fc69e8c2543a63ab",
+    "docs/parameters.json": "be39e6ee0949179366d924f2cffeed3c68122c21686d824e27b05929db2dcae9",
+    "docs/source_provenance.json": "eb6649f3eb5259399ab3d1e124c84db218c323009e69b8b95d7c2829d32495a6",
+    "licenses/nlohmann-json-MIT.txt": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603",
+    "licenses/ompl-rs-BSD.txt": "e0d79cf91679488ddd1b9a9b469a8bc0f3aa97e4606050daf3419ec21bf7ad69",
+    "src/brs.cpp": "2d641d045aa75cfb8b635303a8874762a067efe4b8aa483e50913dc50b0d3001",
+    "src/cli.cpp": "f2f258f96960afca89473c3b663f6510189e4c18dc9bd93f658450cd6841182a",
+    "src/core.hpp": "8f291e07120b74fd66436356d918f6acdf1c7c580fddc1a2e5143a150b09d9ac",
+    "src/geometry.cpp": "4d6dd652ede9e1ba37eba0a5c0b387c1d80cbffe6cc59518fa0a8ac7394c747b",
+    "src/path_output.cpp": "427e312e019771d9c320a7d0e26f883f3061f5b99cd12aadeba6f46b9dcd1fd5",
+    "src/path_output.hpp": "faf01e9c59bedab3c9d7d7cf1af4df467218afe2dd24201d3e1615b132eb633e",
+    "src/planner.cpp": "52263a2be7856b69bd523447d83a389b2dc7f5cc63d99651f2aea8fbb201ed9c",
+    "src/polygon_world.cpp": "67465c0487f5a75426eda9fb028760d80f4a341cb88723bfaf708655766d6aaa",
+    "src/reverse_only.cpp": "b959eb019ca48817ba3ccd6fe683e4936a0411e230a85cca956e5f5f2f7a0087",
+    "src/rs.cpp": "9bc056bb543938b9b70f5a730fba4959650d1681ca023bded6a9bc6a533f63f2",
+    "src/search.cpp": "a1bd609a35e5b12a0e7802d32268c637a49319c2f071bc7525fbca9ddf44f78c",
+    "tests/unit.cpp": "f2d401a354f6e4a50da0dd82a28eb3fb420c1e61a486b49aed5e9d822c67e4d4",
+    "include/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+    "include/pocket_planner/planner.hpp": "7944da96b3edf7be33c5e7e538292d8c383a1d189074772914fee572c2f0f162"
+  }
+}

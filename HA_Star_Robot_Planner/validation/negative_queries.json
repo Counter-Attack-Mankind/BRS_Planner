@@ -1,0 +1,86 @@
+[
+  {
+    "method": "BRS",
+    "test": "start_inside_box",
+    "status": "invalid_start",
+    "passed": true
+  },
+  {
+    "method": "BRS",
+    "test": "goal_outside_workspace",
+    "status": "invalid_goal",
+    "passed": true
+  },
+  {
+    "method": "BRS",
+    "test": "self_crossing_obstacle",
+    "status": "invalid_request",
+    "passed": true
+  },
+  {
+    "method": "BRS",
+    "test": "concave_workspace",
+    "status": "invalid_request",
+    "passed": true
+  },
+  {
+    "method": "BRS",
+    "test": "zero_spacing",
+    "status": "invalid_request",
+    "passed": true
+  },
+  {
+    "method": "BRS",
+    "test": "short_deadline",
+    "status": "timeout",
+    "passed": true
+  },
+  {
+    "method": "BRS",
+    "test": "clockwise_workspace",
+    "status": "success",
+    "passed": true
+  },
+  {
+    "method": "HA",
+    "test": "start_inside_box",
+    "status": "invalid_start",
+    "passed": true
+  },
+  {
+    "method": "HA",
+    "test": "goal_outside_workspace",
+    "status": "invalid_goal",
+    "passed": true
+  },
+  {
+    "method": "HA",
+    "test": "self_crossing_obstacle",
+    "status": "invalid_request",
+    "passed": true
+  },
+  {
+    "method": "HA",
+    "test": "concave_workspace",
+    "status": "invalid_request",
+    "passed": true
+  },
+  {
+    "method": "HA",
+    "test": "zero_spacing",
+    "status": "invalid_request",
+    "passed": true
+  },
+  {
+    "method": "HA",
+    "test": "short_deadline",
+    "status": "timeout",
+    "passed": true
+  },
+  {
+    "method": "HA",
+    "test": "clockwise_workspace",
+    "status": "success",
+    "passed": true
+  }
+]

@@ -1,0 +1,11 @@
+<launch>
+  <arg name="namespace" default="ha_star" />
+  <arg name="request_file" default="$(find ha_star_planner)/examples/02_forward_reverse.json" />
+  <arg name="plan_on_start" default="true" />
+  <group ns="$(arg namespace)">
+    <node pkg="ha_star_planner" type="ha_star_planner_node" name="planner" output="screen">
+      <param name="request_file" value="$(arg request_file)" />
+      <param name="plan_on_start" value="$(arg plan_on_start)" />
+    </node>
+  </group>
+</launch>

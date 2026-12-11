@@ -1,0 +1,29 @@
+[
+  {
+    "command": [
+      "D:\\Chanwo\\RobotPlanners\\tooling\\cmake\\data\\bin\\cmake.exe",
+      "-S",
+      "D:\\Chanwo\\RobotPlanners\\core",
+      "-B",
+      "D:\\Chanwo\\RobotPlanners\\build",
+      "-G",
+      "Ninja",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_CXX_COMPILER=D:\\Chanwo\\tools\\llvm-mingw-20261020-ucrt-x86_64\\bin\\clang++.exe",
+      "-DCMAKE_MAKE_PROGRAM=D:\\Chanwo\\RobotPlanners\\tooling\\bin\\ninja.exe"
+    ],
+    "exit_code": 0,
+    "output": "-- The CXX compiler identification is Clang 23.1.4\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: D:/Chanwo/tools/llvm-mingw-20261020-ucrt-x86_64/bin/clang++.exe - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Configuring done (2.6s)\n-- Generating done (0.1s)\n-- Build files have been written to: D:/Chanwo/RobotPlanners/build\n"
+  },
+  {
+    "command": [
+      "D:\\Chanwo\\RobotPlanners\\tooling\\cmake\\data\\bin\\cmake.exe",
+      "--build",
+      "D:\\Chanwo\\RobotPlanners\\build",
+      "--parallel",
+      "4"
+    ],
+    "exit_code": 0,
+    "output": "[1/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/geometry.cpp.obj\n[2/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/rs.cpp.obj\nD:/Chanwo/RobotPlanners/core/src/rs.cpp:123:21: warning: variable 'Lmin' set but not used [-Wunused-but-set-variable]\n  123 |     double t, u, v, Lmin = path.length(), L;\n      |                     ^\nD:/Chanwo/RobotPlanners/core/src/rs.cpp:192:21: warning: variable 'Lmin' set but not used [-Wunused-but-set-variable]\n  192 |     double t, u, v, Lmin = path.length(), L;\n      |                     ^\nD:/Chanwo/RobotPlanners/core/src/rs.cpp:278:21: warning: variable 'Lmin' set but not used [-Wunused-but-set-variable]\n  278 |     double t, u, v, Lmin = path.length(), L;\n      |                     ^\nD:/Chanwo/RobotPlanners/core/src/rs.cpp:366:21: warning: variable 'Lmin' set but not used [-Wunused-but-set-variable]\n  366 |     double t, u, v, Lmin = path.length() - .5 * pi, L;\n      |                     ^\nD:/Chanwo/RobotPlanners/core/src/rs.cpp:500:21: warning: variable 'Lmin' set but not used [-Wunused-but-set-variable]\n  500 |     double t, u, v, Lmin = path.length() - pi, L;\n      |                     ^\n5 warnings generated.\n[3/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/brs.cpp.obj\n[4/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/planner.cpp.obj\n[5/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/reverse_only.cpp.obj\n[6/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/search.cpp.obj\nD:/Chanwo/RobotPlanners/core/src/search.cpp:23:20: warning: unused function 'key' [-Wunused-function]\n   23 | static std::string key(Pose q, int gear, int cusps = -1) {\n      |                    ^~~\n1 warning generated.\n[7/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/path_output.cpp.obj\n[8/11] Building CXX object CMakeFiles/pocket_planner_core.dir/src/polygon_world.cpp.obj\n[9/11] Building CXX object CMakeFiles/pocket_planner_cli.dir/src/cli.cpp.obj\n[10/11] Linking CXX static library libpocket_planner_core.a\n[11/11] Linking CXX executable pocket_planner_cli.exe\n"
+  }
+]

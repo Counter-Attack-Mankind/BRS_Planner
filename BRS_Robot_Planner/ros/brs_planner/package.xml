@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>brs_planner</name><version>1.0.0</version>
+  <description>BRS geometric planner using the common loading-pocket interface.</description>
+  <maintainer email="libai@zju.edu.cn">Bai Li</maintainer>
+  <license>LicenseRef-Author-Permission</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>roscpp</depend><depend>std_msgs</depend>
+  <depend>geometry_msgs</depend><depend>nav_msgs</depend><depend>visualization_msgs</depend>
+  <depend>pocket_planner_msgs</depend><depend>pocket_planner_core</depend>
+  <exec_depend>rospy</exec_depend>
+</package>

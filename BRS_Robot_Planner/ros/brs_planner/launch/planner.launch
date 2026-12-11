@@ -1,0 +1,11 @@
+<launch>
+  <arg name="namespace" default="brs" />
+  <arg name="request_file" default="$(find brs_planner)/examples/02_forward_reverse.json" />
+  <arg name="plan_on_start" default="true" />
+  <group ns="$(arg namespace)">
+    <node pkg="brs_planner" type="brs_planner_node" name="planner" output="screen">
+      <param name="request_file" value="$(arg request_file)" />
+      <param name="plan_on_start" value="$(arg plan_on_start)" />
+    </node>
+  </group>
+</launch>

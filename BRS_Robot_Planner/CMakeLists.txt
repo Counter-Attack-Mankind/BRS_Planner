@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(brs_planner_standalone LANGUAGES CXX)
+include(CTest)
+set(POCKET_PLANNER_BUILD_TESTS ON CACHE BOOL "Build native unit tests")
+set(POCKET_DEFAULT_METHOD "BRS" CACHE STRING "Default native CLI planner")
+add_subdirectory(ros/pocket_planner_core/native_sources)
